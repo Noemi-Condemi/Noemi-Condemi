@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Noemi 👋
 
-<!--
-**Noemi-Condemi/Noemi-Condemi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer currently completing a Software Development Bootcamp focused on Python, web development, and software development fundamentals.
 
-Here are some ideas to get you started:
+## Technical Skills
+- Python
+- JavaScript
+- HTML
+- CSS
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Personal Finance Tracker – Python command-line application for managing income and expenses
+- Student Management System – Python application for managing student records
+- Portfolio Website – Responsive website built with HTML, CSS and JavaScript
+
+## GitHub
+You can explore my projects here:
+https://github.com/Noemi-Condemi
